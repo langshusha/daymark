@@ -2751,6 +2751,312 @@
           padding-block: 6px;
         }
       }
+      .planActions,
+      .bridgeTop,
+      .bridgeTools,
+      .draftHeader {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .planActions {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+      .planActions button {
+        white-space: nowrap;
+      }
+      #importPlan {
+        display: inline-flex;
+        gap: 7px;
+        align-items: center;
+        color: var(--accent);
+        font-weight: 600;
+      }
+      #importPlan svg {
+        width: 17px;
+        height: 17px;
+      }
+      #bridge {
+        width: min(660px, 94vw);
+        max-height: min(90vh, 90dvh);
+        padding: 0;
+        overflow: auto;
+        scroll-padding-bottom: 86px;
+      }
+      #bridge [hidden] {
+        display: none !important;
+      }
+      #bridgeTitle {
+        margin: 4px 0 0;
+        font-size: 32px;
+        outline: none;
+      }
+      .bridgeTop {
+        justify-content: space-between;
+        padding: 21px 24px 16px;
+      }
+      #closeBridge {
+        font-size: 25px;
+        border-radius: 50%;
+        height: 38px;
+        width: 38px;
+        line-height: 1;
+      }
+      #closeBridge:hover {
+        background: var(--soft);
+      }
+      .bridgeStep {
+        padding: 16px 24px;
+        border-top: 1px solid var(--line);
+      }
+      .bridgeStep h3 {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 16px;
+        margin: 0 0 8px;
+        letter-spacing: -0.2px;
+      }
+      .bridgeStep h3 span {
+        display: grid;
+        place-items: center;
+        background: var(--soft);
+        color: var(--accent);
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        font-size: 13px;
+      }
+      .bridgeTools {
+        gap: 10px 16px;
+        flex-wrap: wrap;
+        margin: 10px 0 7px;
+      }
+      #bridge .bridgeTools label {
+        margin: 0;
+        font-size: 13px;
+      }
+      #bridge .bridgeTools .link {
+        padding: 3px 0;
+        font-size: 13px;
+        text-decoration: none;
+      }
+      #bridge .bridgeTools .link:hover {
+        text-decoration: underline;
+      }
+      #bridge .bridgeTools :last-child {
+        margin-left: auto;
+      }
+      #bridge .bridgeTools .secondary {
+        padding: 8px 13px;
+      }
+      #bridge textarea {
+        vertical-align: top;
+      }
+      #bridge #planSource,
+      #bridge #promptBody {
+        font:
+          13px/1.55 ui-monospace,
+          Menlo,
+          Consolas,
+          monospace;
+      }
+      #bridge .actions {
+        position: sticky;
+        bottom: 0;
+        background: var(--paper);
+        margin: 0;
+        padding: 14px 24px;
+        align-items: center;
+        z-index: 2;
+        flex-wrap: wrap;
+      }
+      #copyResult:empty,
+      #parseError:empty {
+        display: none;
+      }
+      #parseError,
+      .issues {
+        margin-top: 6px;
+        overflow-wrap: anywhere;
+      }
+      #samplePlan:disabled {
+        opacity: 0.5;
+      }
+      .draft {
+        padding: 12px 0;
+        border-top: 1px solid var(--line);
+      }
+      #drafts {
+        margin-top: 14px;
+      }
+      .draft:last-child {
+        padding-bottom: 0;
+      }
+      #bridge .draftHeader input,
+      #bridge .flag input {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        accent-color: var(--accent);
+        margin: 0;
+      }
+      .draftToggle {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-align: left;
+        gap: 10px;
+        padding: 3px 0;
+      }
+      .draftToggle strong,
+      .draftToggle small {
+        display: block;
+        overflow-wrap: anywhere;
+      }
+      .draftToggle strong {
+        font-weight: 620;
+      }
+      .draftToggle small {
+        color: var(--muted);
+        margin-top: 4px;
+        font-size: 12px;
+        white-space: pre-wrap;
+      }
+      .draftToggle em {
+        font-style: normal;
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 600;
+        flex: none;
+      }
+      .draftToggle:hover em {
+        text-decoration: underline;
+      }
+      #bridge .issues {
+        font-size: 12px;
+        color: #943f36;
+      }
+      body[data-theme="night"] #bridge .issues {
+        color: #ffb9ad;
+      }
+      .draftFields {
+        background: color-mix(in srgb, var(--bg) 75%, var(--paper));
+        padding: 4px 14px 13px;
+        margin-top: 8px;
+        border-radius: 12px;
+      }
+      #bridge .draftFields input:not([type="checkbox"]),
+      #bridge .draftFields select,
+      #bridge .draftFields textarea {
+        background: var(--paper);
+        font-size: 14px;
+      }
+      #bridge [aria-invalid="true"] {
+        border-color: #b96550;
+      }
+      #selectionInfo {
+        font-size: 12px;
+        color: var(--muted);
+        margin-right: auto;
+        max-width: 52%;
+      }
+      #bridge .actions .primary:disabled {
+        opacity: 1;
+        background: var(--soft);
+        color: var(--muted);
+      }
+      @media (max-width: 1000px) {
+        .mainhead {
+          flex-wrap: wrap;
+        }
+        .planActions {
+          gap: 7px;
+        }
+        .planActions button {
+          padding: 10px 11px;
+          font-size: 13px;
+        }
+      }
+      @media (max-width: 560px) {
+        .planActions {
+          justify-content: start;
+          width: 100%;
+        }
+        .planActions .primary {
+          flex: 1;
+        }
+        .planActions #importPlan {
+          flex: 1;
+          justify-content: center;
+        }
+        .bridgeTop,
+        .bridgeStep,
+        #bridge .actions {
+          padding: 12px 14px;
+        }
+        #bridge .actions {
+          bottom: -1px;
+          gap: 7px;
+        }
+        #selectionInfo {
+          max-width: none;
+          width: 100%;
+        }
+        .bridgeTools {
+          gap: 8px 12px;
+        }
+        #bridge .bridgeTools :last-child {
+          margin-left: 0;
+        }
+        #bridge .draftFields {
+          padding-inline: 9px;
+        }
+        .draftFields .pair {
+          display: block;
+        }
+        .draftToggle {
+          align-items: start;
+        }
+      }
+      #bridge:not([hidden]) {
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      #bridge .bridgeTop {
+        flex: none;
+      }
+      #bridge #composePlan:not([hidden]),
+      #bridge #reviewPane:not([hidden]) {
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+      }
+      #bridge .bridgeScroll {
+        min-height: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
+        scroll-padding-block: 14px;
+      }
+      #bridge .actions {
+        flex: none;
+        position: static;
+      }
+      @media (max-height: 510px) {
+        #bridge .bridgeTop {
+          padding: 6px 14px;
+        }
+        #bridgeTitle {
+          font-size: 23px;
+        }
+        #bridge .actions {
+          padding: 7px 14px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -2819,7 +3125,7 @@
       <main id="app"></main>
       <footer class="foot">
         DAYMARK / 2027 &nbsp;·&nbsp; YOUR TIME, YOUR OWN MEANING &nbsp;·&nbsp;
-        v0.4
+        v0.5.4
       </footer>
     </div>
     <div id="undoBar" hidden>
@@ -2833,6 +3139,109 @@
     </div>
     <div id="feedback" aria-live="polite"></div>
     <div id="layer" class="layer" hidden>
+      <section
+        class="panel modal"
+        id="bridge"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="bridgeTitle"
+      >
+        <div class="bridgeTop">
+          <div>
+            <div class="eyebrow" id="destination"></div>
+            <h2 id="bridgeTitle" tabindex="-1">Import Plan</h2>
+          </div>
+          <button id="closeBridge" aria-label="Close import">×</button>
+        </div>
+        <div id="composePlan">
+          <div class="bridgeScroll">
+            <section class="bridgeStep">
+              <h3><span>1</span>Plan with AI</h3>
+              <p class="sub">
+                Create a new plan or refine an existing one with your preferred AI assistant. When you're ready, bring your plan back to Daymark.
+              </p>
+              <div class="bridgeTools">
+                <button class="secondary" id="copyPlan">Copy Prompt</button
+                ><a
+                  class="link"
+                  id="openChat"
+                  href="https://chatgpt.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Open ChatGPT
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 12 12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.3"
+                    aria-hidden="true"
+                  >
+                    <path d="M2 10L10 2M3 2H10V9" /></svg
+                ></a>
+                <button
+                  class="link"
+                  id="togglePrompt"
+                  aria-controls="promptBody"
+                  aria-expanded="false"
+                >
+                  View prompt
+                </button>
+              </div>
+              <textarea
+                id="promptBody"
+                rows="6"
+                aria-label="English planning prompt"
+                readonly
+                hidden
+              ></textarea>
+              <div class="sub" id="copyResult" role="status"></div>
+            </section>
+            <section class="bridgeStep">
+              <h3><span>2</span>Import Plan</h3>
+              <div class="bridgeTools">
+                <input id="jsonFile" type="file" accept=".json,application/json" hidden />
+                <button id="pickFile" class="secondary" type="button">Choose JSON file</button>
+                <button class="link" id="samplePlan">Try an example</button>
+              </div>
+              <div class="sub" id="fileStatus" role="status" style="overflow-wrap:anywhere"></div>
+              <label for="planSource">Or paste JSON or a JSON code block</label>
+              <textarea
+                id="planSource"
+                rows="6"
+                placeholder='{ "tasks": [ … ] }'
+                spellcheck="false"
+                autocomplete="off"
+              ></textarea>
+              <div id="parseError" class="err" role="alert"></div>
+            </section>
+          </div>
+          <div class="actions">
+            <button id="cancelImport" class="secondary">Cancel</button
+            ><button id="reviewPlan" class="primary">Review tasks →</button>
+          </div>
+        </div>
+        <div id="reviewPane" hidden>
+          <div class="bridgeScroll">
+            <section class="bridgeStep">
+              <h3><span>3</span>Review &amp; Confirm</h3>
+              <p class="sub">
+                Select tasks to add. Open a row to edit it. Overlaps are
+                allowed. Existing tasks stay in place, including any duplicates.
+              </p>
+              <div id="drafts"></div>
+            </section>
+          </div>
+          <div class="actions">
+            <div id="selectionInfo" role="status"></div>
+            <button id="goBack" class="secondary">Back</button
+            ><button id="confirmPlan" class="primary">Import</button>
+          </div>
+        </div>
+      </section>
+
       <section
         class="panel modal"
         id="editor"
@@ -3195,7 +3604,7 @@
         let ts = list(),
           done = ts.filter((t) => t.done).length,
           d = parse(state.selected);
-        return `<div class="layout"><aside class="side left">${calendar()}${goals()}</aside><section class="panel main"><div class="mainhead"><div><div class="eyebrow">${fmt(d, { weekday: "long" })} · ${d.getFullYear()}</div><h1>${fmt(d, { month: "long", day: "numeric" })}</h1><p>${ts.length ? ts.length + " " + (ts.length === 1 ? "task" : "tasks") + " scheduled" : "Your day is open"}</p></div><button class="primary" data-add="${suggestedStart()}">＋ Add task</button></div><div class="progress"><b>${done} of ${ts.length} completed</b><div class="bar"><i style="width:${ts.length ? (done / ts.length) * 100 : 0}%"></i></div><span>${ts.length ? Math.round((done / ts.length) * 100) : 0}%</span></div><div class="timeline">${timeline()}</div></section></div>`;
+        return `<div class="layout"><aside class="side left">${calendar()}${goals()}</aside><section class="panel main"><div class="mainhead"><div><div class="eyebrow">${fmt(d, { weekday: "long" })} · ${d.getFullYear()}</div><h1>${fmt(d, { month: "long", day: "numeric" })}</h1><p>${ts.length ? ts.length + " " + (ts.length === 1 ? "task" : "tasks") + " scheduled" : "Your day is open"}</p></div><div class="planActions"><button class="secondary" id="importPlan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Import Plan</button><button class="primary" data-add="${suggestedStart()}">＋ Add task</button></div></div><div class="progress"><b>${done} of ${ts.length} completed</b><div class="bar"><i style="width:${ts.length ? (done / ts.length) * 100 : 0}%"></i></div><span>${ts.length ? Math.round((done / ts.length) * 100) : 0}%</span></div><div class="timeline">${timeline()}</div></section></div>`;
       }
       // Cumulative awards store only their first unlock time. Personal keepsakes
       // live on their task so name and journal edits never duplicate an award.
@@ -3573,7 +3982,7 @@
         ($("#extras").hidden = !$("#milestone").checked);
       const COST = 3,
         THRESHOLD = 0.9,
-        STORAGE = "daymark-v4";
+        STORAGE = "daymark-v5";
       const home = () => (state.demo ? "2027-01-12" : key(new Date()));
       const balance = () => state.days.length - state.spent;
       const validDay = (d) =>
@@ -3747,7 +4156,9 @@
           legacy = false;
         if (writable && source === null) {
           try {
-            source = localStorage.getItem("daymark-v3");
+            source =
+              localStorage.getItem("daymark-v4") ??
+              localStorage.getItem("daymark-v3");
             if (source === null) {
               source = localStorage.getItem("daymark-v2");
               legacy = true;
@@ -3951,7 +4362,15 @@
         const t = list().find((x) => x.id === id);
         if (!t) return;
         if (t.done) {
-          correct(t);
+          // Past the undo window, a real completion record needs confirmation.
+          if (state.demo || currentAction(t)) correct(t);
+          else
+            ask(
+              "Mark incomplete?",
+              "The original completion time will be lost. Journal and related task medals will update. Daily points stay yours.",
+              "Mark incomplete",
+              () => correct(t),
+            );
           return;
         }
         if (early(t)) return;
@@ -4046,6 +4465,7 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
         $("#toast").hidden = true;
         quiet();
         $("#detail").hidden = panel !== $("#detail");
+        bridge.hidden = panel !== bridge;
         if (layer.hidden) opener = document.activeElement;
         layer.hidden = false;
         $(".wrap").setAttribute("inert", "");
@@ -4056,6 +4476,14 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
         focus.focus();
       }
       function closePanel() {
+        if (!bridge.hidden) {
+          bridge.hidden = true;
+          bridgeSession++;
+          sourceBox.value = "";
+          draftSource = null;
+          drafts = [];
+          $("#drafts").replaceChildren();
+        }
         pending = null;
         layer.hidden =
           editor.hidden =
@@ -4108,7 +4536,7 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
         }
         if (event.key !== "Tab") return;
         const controls = [
-          ...layer.querySelectorAll("input,textarea,select,button"),
+          ...layer.querySelectorAll("input,textarea,select,button,a[href]"),
         ].filter((el) => !el.disabled && el.getClientRects().length);
         const first = controls[0],
           last = controls[controls.length - 1];
@@ -4171,7 +4599,7 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
           ? "2027 Preview · sample plans & simulated times"
           : "My calendar · local time";
         $("#modeSwitch").textContent = state.demo
-          ? "My calendar"
+          ? "Start my own calendar"
           : "2027 preview";
         document.querySelectorAll(".nav button").forEach((b) => {
           const active = b.dataset.page === page;
@@ -4353,7 +4781,9 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
             late: old.late,
             legacy: old.legacy,
           });
-        } else t.planned = state.demo || beforeDeadline(day, end);
+        } else
+          t.planned =
+            state.demo || !!old?.planned || beforeDeadline(day, end);
         if (old && state.selected === day) list()[list().indexOf(old)] = t;
         else {
           if (old) detach(old);
@@ -4389,6 +4819,7 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
         const b = e.target.closest("button");
         if (!b || b.disabled || layer.contains(b) || !layer.hidden) return;
         const d = b.dataset;
+        if (b.id === "importPlan") return openBridge();
         if (d.medal) return detail(d.medal);
         if (d.tab) {
           tab = d.tab;
@@ -4424,7 +4855,8 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
         } else if (d.date) {
           selectDay(d.date);
           $(".date.sel").focus({ preventScroll: true });
-        } else if (d.add) openForm(null, d.add, d.limit);
+        } else if (d.add)
+          openForm(null, d.limit ? d.add : suggestedStart(), d.limit);
         else if (d.edit) openForm(d.edit);
         else if (d.complete) complete(d.complete);
         else if (d.preview) {
@@ -4433,6 +4865,467 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
           $("[data-preview]").focus({ preventScroll: true });
         } else if (d.themeChoice) choose(d.themeChoice);
       });
+      // Import is a local draft until the final, explicit confirmation.
+      const bridge = $("#bridge"),
+        sourceBox = $("#planSource");
+      let drafts = [],
+        draftSource = null,
+        bridgeSession = 0;
+      const examplePlan = {
+        tasks: [
+          {
+            title: "Sketch a reading map",
+            date: "2027-01-14",
+            start: "09:00",
+            end: "09:40",
+            category: "learning",
+            note: "Choose three essays and write a question for each.",
+          },
+          {
+            title: "Walk by the river",
+            date: "2027-01-14",
+            start: "16:00",
+            end: "16:45",
+            category: "health",
+            note: "Take the long path home.",
+          },
+          {
+            title: "Finish the first portfolio page",
+            date: "2027-01-15",
+            start: "10:00",
+            end: "11:30",
+            category: "create",
+            note: "Pair the finished sketch with a short introduction.",
+            memento: {
+              name: "The first page",
+              text: "A small beginning, in my own handwriting.",
+            },
+          },
+        ],
+      };
+      const planPrompt = () => `Help me create or organize a personal plan that I can bring into Daymark, my calendar and personal achievement tool.
+
+Use any relevant context from our conversation. If I don't have a plan yet, help me develop one through a natural conversation. Feel free to ask questions, explore ideas, and suggest practical arrangements based on my goals and preferences.
+
+Today is ${fmt(new Date(), { weekday: "long" })}, ${key(new Date())} (my local date).
+
+Communicate in my preferred language. Keep the conversation natural, and do not overwhelm me with questions or choices at the beginning.
+
+When I am ready to import the plan, convert our agreed schedule into the Daymark JSON format specified below.
+
+Until then, treat this as an ordinary planning conversation, not a data-entry or formatting exercise.
+
+The following JSON rules apply only to the final export. They do not apply to our planning conversation. I make the final decisions. If I ask to export an already agreed schedule, export it directly.
+
+When the plan is ready for export, let me choose between copyable JSON in a code block and a downloadable JSON file, if supported. If I have already specified a preference, follow it directly. If file generation is unavailable, provide copyable JSON instead.
+
+The exported JSON must contain a single object with a "tasks" array. Use double quotes, no comments or trailing commas. Each item is a separate task with these fields:
+- "title": required, 1–100 characters.
+- "date": required, a real local date in YYYY-MM-DD format, year 1000–9999.
+- "start" and "end": required, local 24-hour HH:MM from 00:00 to 23:59. Start must be before end on the same day. Overlaps are fine. Do not create overnight tasks.
+- "category": exactly one of "career" (Career), "learning" (Learning), "health" (Wellbeing), "create" (Create), "life" (Personal).
+- "note": optional description, up to 240 characters.
+- "memento": optional object ONLY if I request a commemorative milestone for this task. Its optional fields are "name" (medal name, up to 70 characters) and "text" (dedication, up to 220 characters). Omit the object for ordinary tasks.
+
+Omit optional fields that are not used. Never output null.
+
+Use my language for task titles and notes. Include one or multiple dates, up to 100 tasks per batch. Do not include IDs, completion states, rewards, balances, medals already earned, or other fields. Do not include this example in my plan.
+
+Example format:
+${JSON.stringify({ tasks: [examplePlan.tasks[0], examplePlan.tasks[2]] }, null, 2)}`;
+      function openBridge() {
+        bridgeSession++;
+        drafts = [];
+        draftSource = null;
+        $("#destination").textContent = state.demo
+          ? "2027 Preview · sample calendar"
+          : "My calendar · local time";
+        $("#promptBody").value = planPrompt();
+        togglePrompt(false);
+        sourceBox.value = "";
+        resetSource();
+        $("#copyResult").textContent = $("#parseError").textContent = "";
+        $("#drafts").replaceChildren();
+        $("#composePlan").hidden = false;
+        $("#reviewPane").hidden = true;
+        showPanel(bridge, $("#bridgeTitle"));
+        bridge
+          .querySelectorAll(".bridgeScroll")
+          .forEach((el) => (el.scrollTop = 0));
+      }
+      function togglePrompt(open) {
+        $("#promptBody").hidden = !open;
+        $("#togglePrompt").setAttribute("aria-expanded", String(open));
+        $("#togglePrompt").textContent = open ? "Hide prompt" : "View prompt";
+      }
+      $("#togglePrompt").onclick = () => togglePrompt($("#promptBody").hidden);
+      $("#closeBridge").onclick = $("#cancelImport").onclick = closePanel;
+      $("#copyPlan").onclick = async () => {
+        const session = bridgeSession;
+        const result = $("#copyResult");
+        const text = ($("#promptBody").value = planPrompt());
+        try {
+          await navigator.clipboard.writeText(text);
+          if (session === bridgeSession)
+            result.textContent =
+              "Prompt copied. Paste it into your AI conversation.";
+        } catch {
+          if (
+            session !== bridgeSession ||
+            bridge.hidden ||
+            $("#composePlan").hidden
+          )
+            return;
+          togglePrompt(true);
+          $("#promptBody").focus();
+          $("#promptBody").select();
+          let copied = false;
+          try {
+            copied = document.execCommand("copy");
+          } catch {}
+          result.textContent = copied
+            ? "Prompt copied."
+            : "Automatic copy is blocked. Press ⌘C or Ctrl+C to copy the selected prompt.";
+        }
+      };
+      $("#samplePlan").onclick = () => {
+        if (sourceBox.value.trim() && !$("#samplePlan").dataset.replace) {
+          $("#samplePlan").dataset.replace = "yes";
+          $("#samplePlan").textContent = "Replace pasted text with example?";
+          return;
+        }
+        const day = state.selected,
+          next = parse(day);
+        next.setDate(next.getDate() + 1);
+        const tasks = examplePlan.tasks.map((x, i) => ({
+          ...x,
+          date: i === 2 && validDay(key(next)) ? key(next) : day,
+        }));
+        sourceBox.value = JSON.stringify({ tasks }, null, 2);
+        resetSource();
+        sourceBox.scrollTop = 0;
+        sourceBox.focus();
+      };
+      let readNumber=0;
+      function resetSource() {
+        readNumber++;
+        $("#fileStatus").textContent="";
+        $("#samplePlan").textContent = "Try an example";
+        delete $("#samplePlan").dataset.replace;
+        $("#parseError").textContent = "";
+        sourceBox.removeAttribute("aria-invalid");
+      }
+      sourceBox.oninput = resetSource;
+      const fields = ["title", "date", "start", "end", "category", "note"];
+      const categoryKeys = Object.keys(cats);
+      function onlyFields(obj, allowed, where) {
+        const extra = Object.keys(obj).filter((k) => !allowed.includes(k));
+        if (extra.length)
+          throw Error(
+            where +
+              " contains unsupported fields: " +
+              extra.join(", ").slice(0, 180) +
+              ". Remove these fields. Completion and reward data cannot be imported.",
+          );
+      }
+      function readPlan(source) {
+        if (!source) throw Error("Paste a plan or choose Try an example.");
+        if (source.length > 500000)
+          throw Error("This plan is too large. Split it into smaller batches.");
+        const fence = source.match(/^```(?:json)?\s*([\s\S]*?)\s*```$/i);
+        let parsed;
+        try {
+          parsed = JSON.parse(fence ? fence[1] : source);
+        } catch {
+          // Accept one fenced block surrounded by the assistant's own text.
+          const blocks = [
+            ...source.matchAll(/```(?:json)?\s*([\s\S]*?)\s*```/gi),
+          ];
+          try {
+            if (blocks.length !== 1) throw Error();
+            parsed = JSON.parse(blocks[0][1]);
+          } catch {
+            throw Error(
+              "Invalid JSON. Paste only the JSON or one fenced JSON block. Check quotes, commas and brackets.",
+            );
+          }
+        }
+        if (record(parsed) && Object.hasOwn(parsed, "tasks")) {
+          onlyFields(parsed, ["tasks"], "The plan");
+          parsed = parsed.tasks;
+        } else if (record(parsed)) parsed = [parsed];
+        if (!Array.isArray(parsed) || !parsed.length)
+          throw Error('Expected a nonempty "tasks" array.');
+        if (parsed.length > 100)
+          throw Error(
+            "Import up to 100 tasks at a time. Split this plan into smaller batches.",
+          );
+        return parsed.map((item, i) => {
+          const label = "Task " + (i + 1);
+          if (!record(item)) throw Error(label + " must be a JSON object.");
+          onlyFields(item, [...fields, "memento"], label);
+          if (item.memento != null) {
+            if (!record(item.memento))
+              throw Error(
+                label +
+                  ': "memento" must be an object with optional "name" and "text".',
+              );
+            onlyFields(item.memento, ["name", "text"], label + " milestone");
+          }
+          const row = { selected: true, milestone: !!item.memento };
+          for (const k of [...fields, "name", "text"]) {
+            const v =
+              k === "name" || k === "text" ? item.memento?.[k] : item[k];
+            if (v != null && typeof v !== "string")
+              throw Error(label + ': "' + k + '" must be text.');
+            row[k] = (v ?? "").trim();
+          }
+          return row;
+        });
+      }
+      function problems(r) {
+        const out = {};
+        if (!r.title.trim()) out.title = "Enter a task name.";
+        else if (r.title.trim().length > 100 || /[\r\n]/.test(r.title))
+          out.title = "Use a single line of at most 100 characters.";
+        if (!validDay(r.date)) out.date = "Enter a valid date (YYYY-MM-DD).";
+        for (const k of ["start", "end"]) {
+          const value = r[k];
+          if (!validTime(value))
+            out[k] = "Use HH:MM for " + k + " (00:00–23:59).";
+          else if (!out.date) {
+            const dt = new Date(instant(r.date, value));
+            if (
+              key(dt) !== r.date ||
+              time(dt.getHours() * 60 + dt.getMinutes()) !== value
+            )
+              out[k] = "This local " + k + " time does not exist on that date.";
+          }
+        }
+        if (!out.start && !out.end && r.start >= r.end)
+          out.end =
+            "End must follow start on the same day. Overnight tasks are not supported.";
+        if (!categoryKeys.includes(r.category))
+          out.category = "Choose a category.";
+        if (r.note.trim().length > 240)
+          out.note = "Use at most 240 characters for the description.";
+        if (r.milestone) {
+          if (r.name.trim().length > 70 || /[\r\n]/.test(r.name))
+            out.name =
+              "Use a single line of at most 70 characters for the medal name.";
+          if (r.text.trim().length > 220)
+            out.text = "Use at most 220 characters for the dedication.";
+        }
+        return out;
+      }
+      function draftHTML(r, i) {
+        const open = Object.keys(problems(r)).length > 0;
+        function field(k, label, hint = "", area = false) {
+          const id = "draft" + i + k;
+          return (
+            `<label for="${id}">${label}</label>` +
+            (area
+              ? `<textarea id="${id}" rows="2" data-key="${k}">${esc(r[k])}</textarea>`
+              : `<input type="text" autocomplete="off" id="${id}" placeholder="${hint}" data-key="${k}" value="${esc(r[k])}">`)
+          );
+        }
+        return `<article class="draft" data-index="${i}">
+ <div class="draftHeader"><input type="checkbox" data-key="selected" aria-label="Include task ${i + 1}" ${r.selected ? "checked" : ""}>
+ <button class="draftToggle" aria-expanded="${open}" aria-controls="fields${i}"><span><strong></strong><small></small></span><em>${open ? "Done" : "Edit"}</em></button></div>
+ <div class="issues" id="issues${i}" hidden></div>
+ <div class="draftFields" id="fields${i}" ${open ? "" : "hidden"}>
+ ${field("title", "Task name")}
+ <div class="formrow pair"><div>${field("date", "Date", "YYYY-MM-DD")}</div><div>
+ <label for="draft${i}category">Category</label><select id="draft${i}category" data-key="category"><option value="">Choose category</option>${categoryKeys.map((k) => `<option value="${k}" ${r.category === k ? "selected" : ""}>${cats[k].name}</option>`).join("")}</select></div></div>
+ <div class="formrow"><div>${field("start", "Start", "HH:MM")}</div><div>${field("end", "End", "HH:MM")}</div></div>
+ ${field("note", "Description", "", true)}
+ <label class="flag"><input type="checkbox" data-key="milestone" ${r.milestone ? "checked" : ""}>Commemorative Milestone</label>
+ <div class="memoDraft" ${r.milestone ? "" : "hidden"}>${field("name", "Medal name", "Use task name")}${field("text", "Dedication", "", true)}</div>
+ </div></article>`;
+      }
+      function refreshDraft(el) {
+        const r = drafts[+el.dataset.index],
+          issues = problems(r);
+        el.querySelector("strong").textContent =
+          r.title.trim() || "Untitled task";
+        const category = categoryKeys.includes(r.category)
+          ? cats[r.category].name
+          : r.category || "No category";
+        el.querySelector("small").textContent = [
+          (r.date || "No date") +
+            " · " +
+            (r.start || "?") +
+            " – " +
+            (r.end || "?") +
+            " · " +
+            category,
+          r.note.trim(),
+          r.milestone
+            ? "✧ " +
+              (r.name.trim() || r.title.trim()) +
+              (r.text.trim() ? " — " + r.text.trim() : "")
+            : "",
+        ]
+          .filter(Boolean)
+          .join("\n");
+        const status = el.querySelector(".issues");
+        status.textContent = Object.values(issues).join(" ");
+        status.hidden = !status.textContent;
+        el.querySelector(".memoDraft").hidden = !r.milestone;
+        el.querySelectorAll("[data-key]").forEach((input) => {
+          const invalid = !!issues[input.dataset.key];
+          input.setAttribute("aria-invalid", String(invalid));
+          if (invalid) input.setAttribute("aria-describedby", status.id);
+          else input.removeAttribute("aria-describedby");
+        });
+      }
+      function selection() {
+        const items = drafts.filter((r) => r.selected);
+        const errors = items.filter(
+          (r) => Object.keys(problems(r)).length,
+        ).length;
+        $("#selectionInfo").textContent =
+          items.length +
+          " of " +
+          drafts.length +
+          " selected" +
+          (errors ? " · Fix or deselect " + errors + " invalid" : "") +
+          (writable ? "" : " · Temporary only");
+        $("#confirmPlan").disabled = !items.length || !!errors;
+        $("#confirmPlan").textContent =
+          "Import " +
+          items.length +
+          (items.length === 1 ? " task" : " tasks") +
+          (state.demo ? " to Preview" : "");
+        return errors ? [] : items;
+      }
+      $("#drafts").onclick = (e) => {
+        const b = e.target.closest(".draftToggle");
+        if (!b) return;
+        const pane = b.closest(".draft").querySelector(".draftFields");
+        pane.hidden = !pane.hidden;
+        b.setAttribute("aria-expanded", String(!pane.hidden));
+        b.querySelector("em").textContent = pane.hidden ? "Edit" : "Done";
+      };
+      function editDraft(e) {
+        const input = e.target,
+          k = input.dataset.key;
+        if (!k) return;
+        const el = input.closest(".draft"),
+          r = drafts[+el.dataset.index];
+        r[k] = input.type === "checkbox" ? input.checked : input.value;
+        refreshDraft(el);
+        selection();
+      }
+      $("#drafts").oninput = editDraft;
+      $("#drafts").onchange = (e) => {
+        if (e.target.matches("select,input[type=checkbox]")) editDraft(e);
+      };
+      $("#pickFile").onclick = () => $("#jsonFile").click();
+      $("#jsonFile").onchange = async (event) => {
+        const file = event.target.files[0];
+        event.target.value = "";
+        if (!file) return;
+        resetSource();
+        const session=bridgeSession, request=readNumber;
+        const active=()=>session===bridgeSession && request===readNumber &&
+          !bridge.hidden && !$("#composePlan").hidden;
+        const status=$("#fileStatus");
+        try {
+          if (!/\.json$/i.test(file.name)) throw Error("Choose a .json file.");
+          if (file.size > 2000000) throw Error("This file is too large. Split it into smaller JSON files.");
+          status.textContent="Reading locally…";
+          const bytes=await file.arrayBuffer();
+          if(!active()) return;
+          let text;
+          try { text=new TextDecoder("utf-8",{fatal:true}).decode(bytes).trim(); }
+          catch { throw Error("Save the JSON file as UTF-8 and try again."); }
+          readPlan(text);
+          sourceBox.value=text;
+          status.textContent="Loaded locally · "+file.name;
+          $("#reviewPlan").click();
+        } catch(err) {
+          if(!active())return;
+          status.textContent="";
+          const error=$("#parseError");
+          error.textContent=err instanceof DOMException?"Could not read this file. Choose it again or paste JSON.":err.message;
+          error.scrollIntoView({block:"nearest"});
+        }
+      };
+      $("#reviewPlan").onclick = () => {
+        const text = sourceBox.value.trim();
+        try {
+          if (text !== draftSource) {
+            drafts = readPlan(text);
+            draftSource = text;
+            $("#drafts").innerHTML = drafts.map(draftHTML).join("");
+            $("#drafts").querySelectorAll(".draft").forEach(refreshDraft);
+          }
+          $("#composePlan").hidden = true;
+          $("#reviewPane").hidden = false;
+          selection();
+          $("#bridgeTitle").focus();
+          bridge
+            .querySelectorAll(".bridgeScroll")
+            .forEach((el) => (el.scrollTop = 0));
+        } catch (err) {
+          $("#parseError").textContent = err.message;
+          sourceBox.setAttribute("aria-invalid", "true");
+          sourceBox.focus();
+          $("#parseError").scrollIntoView({ block: "nearest" });
+        }
+      };
+      $("#goBack").onclick = () => {
+        $("#composePlan").hidden = false;
+        $("#reviewPane").hidden = true;
+        sourceBox.focus();
+      };
+      $("#confirmPlan").onclick = () => {
+        if (
+          bridge.hidden ||
+          $("#reviewPane").hidden ||
+          $("#confirmPlan").disabled
+        )
+          return;
+        const items = selection();
+        if (!items.length) return;
+        const now = Date.now();
+        const incoming = items.map((r) => {
+          const t = task(
+            newId(),
+            r.title.trim(),
+            r.category,
+            r.start,
+            r.end,
+            r.note.trim(),
+          );
+          t.planned = state.demo || beforeDeadline(r.date, r.end, now);
+          if (r.milestone)
+            t.memento = { name: r.name.trim() || t.title, text: r.text.trim() };
+          return { day: r.date, t };
+        });
+        $("#confirmPlan").disabled = true;
+        commitCompletion();
+        for (const { day, t } of incoming) (state.tasks[day] ??= []).push(t);
+        const dates = [...new Set(incoming.map((x) => x.day))].sort();
+        state.selected = dates[0];
+        save();
+        closePanel();
+        render();
+        notify(
+          "Imported " +
+            items.length +
+            (items.length === 1 ? " task" : " tasks") +
+            " · " +
+            dates.length +
+            (dates.length === 1 ? " date" : " dates") +
+            " · " +
+            (state.demo ? "2027 Preview" : "My calendar"),
+        );
+        $("#importPlan").focus({ preventScroll: true });
+        $(".mainhead").scrollIntoView({ block: "nearest" });
+      };
+
       function syncClock() {
         if (page !== "calendar" || state.demo || !layer.hidden) return;
         for (const b of document.querySelectorAll("[data-complete]")) {
@@ -4455,6 +5348,8 @@ ${settings ? `<label class="panel agentPref"><span>Show Agent<small>Short notes 
         else notify(message);
       });
       save();
+      // Open My calendar on today, not on the last date viewed.
+      db.personal.selected = key(new Date());
       render();
       speak("A new day, a new page.");
       // Refresh a page restored by the browser's back/forward cache only if another
